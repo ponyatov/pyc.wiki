@@ -12,7 +12,7 @@ wiki: https://github.com/ponyatov/pyc/wiki
 
 manual: https://ponyatov.github.io/pyc/
 
-* [[homoiconic]] engine
+* [[homoiconic]] engine uses [[frame]]s
 * [[metaprogramming]] via [[code generation]]
 * [[FORTH]]-like scripting/command language [[metaL]]
 * [[embedded C]] targets: [[CortexM]], [[MSP430]], [[embedded Linux]]
