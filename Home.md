@@ -1,4 +1,5 @@
-# [[hedge64x64.png]] pyC
+![@image html https://github.com/ponyatov/pyc/wiki/hedge64x64.png](https://github.com/ponyatov/pyc/wiki/hedge64x64.png)
+# pyC
 ## embedded C code autogen
 
 [[low-level programming]] using [[code generation]] in **any highest level language** ([[Python]], Scala, Haskell,..)
