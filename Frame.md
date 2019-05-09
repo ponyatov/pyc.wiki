@@ -10,3 +10,4 @@ Original Marvin Minsky's concept *lacks some principal features* for software de
 
 In practice, the techniques and capabilities of the frame model and object-oriented languages overlap significantly so much as we can treat frames not only a native superset of OOP but they drastically extend object design concepts wider: we can represent any knowledge in frames, and use any programming paradigms as we desire. 
 
+It should be especially noted that the frame model includes executable semantic: slots not only be able to be computational, but there are daemons acts as separated computational agents. As we have both knowledge representation and computational data structures, we must go one step further and **treat [[frame graph]] systems** as the **[[homoiconic]] programming language** and **full powered computational model**.
