@@ -1,3 +1,5 @@
+# code generation
+
 How large your legacy codebase, and how large computing loads you want to produce?
 
 Maybe it's time to move out from standard [[FORTH]] to the integration with mainstream systems? I'm experimenting with an interpreter written in Python, which represents programs in graphs of homoiconic objects, and such alike implementation of FORTH-like language [[metaL]] works reasonably easy not only to use but to implement from a scratch. I throw out FORTH standards, use symbolical addressing in place of ugly memory image integer addresses, and it gives me real freedom to integrate with any system and any modern mainstream object language. For example, last week I was bitten by Scala, and I took the same frame object model in the role of learning sample.
