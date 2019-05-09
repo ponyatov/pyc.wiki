@@ -7,6 +7,8 @@ github: https://github.com/ponyatov/pyc
 
 wiki: https://github.com/ponyatov/pyc/wiki
 
+manual: https://ponyatov.github.io/pyc/
+
 * [[homoiconic]] engine
 * [[metaprogramming]] via [[code generation]]
 * [[FORTH]]-like scripting/command language [[metaL]]
