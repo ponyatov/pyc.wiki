@@ -3,6 +3,7 @@
 * https://ponyatov.quora.com/metaL-homoiconic-metaprogramming-language-based-on-Minsky-Frames-model
 * https://ponyatov.quora.com/Frame-based-MCU-firmware-reengineering-generator
 
-Frames are very close to objects and class hierarchies in object-oriented languages although their fundamental design goals are different. Frames are focused on the explicit and intuitive representation of knowledge whereas objects focus on encapsulation and information hiding.
+Frames originated as a technology used for knowledge representation in artificial intelligence. 
+They are very close to objects and class hierarchies in object-oriented languages although their fundamental design goals are different. Frames are focused on the explicit and intuitive representation of knowledge whereas objects focus on encapsulation and information hiding.
 
 Original Marvin Minsky's concept *lacks some principal features* for software design, so I *must extend it* with ability to store **sequential collections**. In result extended frame model able to natively represent attribute grammar and AST trees treated as a required model for source code representation, and compilers design.
