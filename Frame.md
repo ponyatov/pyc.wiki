@@ -7,3 +7,6 @@ Frames originated as a technology used for knowledge representation in artificia
 They are very close to objects and class hierarchies in object-oriented languages although their fundamental design goals are different. Frames are focused on the explicit and intuitive representation of knowledge whereas objects focus on encapsulation and information hiding.
 
 Original Marvin Minsky's concept *lacks some principal features* for software design, so I *must extend it* with ability to store **sequential collections**. In result extended frame model able to natively represent attribute grammar and AST trees treated as a required model for source code representation, and compilers design.
+
+In practice, the techniques and capabilities of the frame model and object-oriented languages overlap significantly so much as we can treat frames not only a native superset of OOP but they drastically extend object design concepts wider: we can represent any knowledge in frames, and use any programming paradigms as we desire. 
+
